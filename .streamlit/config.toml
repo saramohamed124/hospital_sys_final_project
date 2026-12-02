@@ -1,0 +1,7 @@
+# Theme matched to the slide deck (change the hex codes to your exact colours)
+[theme]
+primaryColor = "#E0574D"
+backgroundColor = "#E8F0FD"
+secondaryBackgroundColor = "#DCE8FB"
+textColor = "#2B2D42"
+font = "sans serif"
