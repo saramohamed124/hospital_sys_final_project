@@ -36,7 +36,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 st.markdown(
-    "**Code:** BIS-EV-23-HS &nbsp;|&nbsp; **Course:** Software and System Quality &nbsp;|&nbsp; **Supervisor:** Assoc. Prof. Mohamed Abd Elfattah"
+    "**Code:** BIS-EV-23-HS &nbsp;|&nbsp; **Course:** Software and System Quality &nbsp;|&nbsp; **Prepared by:** Sara Mohamed Abdullah Mohamaden &nbsp;|&nbsp; **Supervisor:** Assoc. Prof. Mohamed Abd Elfattah"
 )
 st.caption(
     "Hospital information system | ER triage function | 7-year horizon | Decision maker: Hospital board. "
