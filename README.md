@@ -213,7 +213,7 @@ Python cannot import file names that contain hyphens, so the files use plain nam
 1. Push this folder to a public GitHub repository.
 2. Open Streamlit Community Cloud (share.streamlit.io) and sign in with GitHub.
 3. Choose **New app**, select the repository and set the main file to `app.py`.
-4. Click **Deploy**. Live demo: `[ADD LINK HERE]`
+4. Click **Deploy**. Live demo: `https://hostpital.streamlit.app/`
 
 ## 14. Limitations
 
